@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>💖 Happy Birthday Sayang! 💖</title>
+  <meta name="description" content="Kartu ucapan ulang tahun spesial penuh cinta">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💖</text></svg>">
+</head>
+<body>
+
+  <!-- Loading Screen -->
+  <div class="loading-screen" id="loading-screen">
+    <div class="loading-heart"></div>
+    <p class="loading-text">something special for you...</p>
+  </div>
+
+  <!-- Floating Hearts Background -->
+  <div class="floating-hearts"></div>
+
+  <!-- Confetti Canvas -->
+  <canvas id="confetti-canvas"></canvas>
+
+  <!-- Envelope Section -->
+  <section class="envelope-wrapper">
+    <div class="envelope-container">
+      <div class="envelope" id="envelope">
+        <div class="envelope-flap"></div>
+        <div class="envelope-stamp">💌</div>
+        <div class="envelope-body">
+          <div style="text-align:center;">
+            <span class="envelope-heart">💖</span>
+            <p class="envelope-text">Tap to Open ✨</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Birthday Card -->
+  <div class="card-container" id="card-container">
+    <div class="card">
+
+      <!-- Hero Section -->
+      <div class="card-hero">
+        <div class="hero-content">
+          <span class="hero-badge">🎂 Special Day 🎂</span>
+          <h1 class="hero-title">Happy Birthday!</h1>
+          <p class="hero-subtitle">~ Untuk yang paling spesial di hatiku ~</p>
+        </div>
+      </div>
+
+      <!-- Characters -->
+      <div class="characters-section">
+        <img src="assets/foto_1.jpeg" alt="Keysa" class="character-img" loading="lazy">
+        <img src="assets/foto_2.jpeg" alt="Keysa" class="character-img delay" loading="lazy">
+        <img src="assets/foto_3.jpeg" alt="Keysa" class="character-img " loading="lazy">
+      </div>
+
+      <!-- Main Image -->
+      <div class="main-image-section">
+        <img src="assets/nailong_bopeep.png" alt="Nailong & Bo Peep Birthday" class="main-image" loading="lazy">
+      </div>
+
+      <!-- Message -->
+      <div class="message-section">
+        <div class="message-divider">
+          <span class="divider-line"></span>
+          <span class="divider-icon">🌸</span>
+          <span class="divider-line"></span>
+        </div>
+        <p class="message-text">
+          Barakallah fi umrikkk adikkkkk. alhamdulillah allah masihh memberi kesempatan adik berkembang dan terus belajar sampe sekarang  💗
+          <br><br>
+          Setiap hari bersama dirimu adalah <span class="highlight">hadiah terindah</span> yang pernah abang terima. 🌷
+          <br><br>
+          maaf ya dengan bertambah nya umur adikk, tidak ada yang spesial yang abang kasih ke adikk, abang hanya memberi beberapa hal yang abang sanggup kasih ke adikk.
+          <br><br>
+          Semoga di tahun ini, semua <span class="highlight">mimpi-mimpi</span> indahmu jadi kenyataan, 
+          dan senyummu selalu bersinar cerah seperti <span class="highlight">bintang</span> yang paling terang! ⭐
+          <br><br>
+          dan abang selalu berdoa, kemudahan dan kelancaran dalam menuju cita cita adik membersamai terus yaaa♡♡♡
+          <br><br>
+          
+          Happy Birthday, my love! 🎂💖
+        </p>
+      </div>
+
+      <!-- Wishes Grid -->
+      <div class="wishes-section">
+        <div class="wishes-grid">
+          <div class="wish-card">
+            <span class="wish-icon">💕</span>
+            <h3 class="wish-title">Cinta</h3>
+            <p class="wish-desc">Semoga cinta kita makin kuat setiap harinya</p>
+          </div>
+          <div class="wish-card">
+            <span class="wish-icon">🌟</span>
+            <h3 class="wish-title">Kesuksesan</h3>
+            <p class="wish-desc">Semoga semua cita-cita kamu tercapai</p>
+          </div>
+          <div class="wish-card">
+            <span class="wish-icon">😊</span>
+            <h3 class="wish-title">Kebahagiaan</h3>
+            <p class="wish-desc">Semoga selalu bahagia di setiap langkahmu</p>
+          </div>
+          <div class="wish-card">
+            <span class="wish-icon">💪</span>
+            <h3 class="wish-title">Kesehatan</h3>
+            <p class="wish-desc">Semoga selalu sehat dan diberi kekuatan</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Cake -->
+      <div class="cake-section">
+        <img src="assets/cake.png" alt="Birthday Cake" class="cake-image" loading="lazy">
+        <br>
+        <button class="blow-candle-btn" id="blow-candle-btn">🕯️ Tiup Lilinnya! 🕯️</button>
+      </div>
+
+      <!-- Photobooth Section -->
+      <div class="photobooth-section" id="photobooth-section">
+        <div class="message-divider">
+          <span class="divider-line"></span>
+          <span class="divider-icon">📸</span>
+          <span class="divider-line"></span>
+        </div>
+        <h2 class="photobooth-title">Birthday Photobooth! 📷</h2>
+        <p class="photobooth-subtitle">Yuk abadikan dulu sayangg</p>
+
+        <!-- Camera View -->
+        <div class="photobooth-camera-area" id="camera-area">
+          <div class="camera-preview-wrapper">
+            <video id="camera-video" autoplay playsinline muted></video>
+            <div class="camera-overlay">
+              <img src="assets/nailong.png" alt="Nailong" class="camera-sticker sticker-left">
+              <img src="assets/bopeep.png" alt="Bo Peep" class="camera-sticker sticker-right">
+            </div>
+            <div class="camera-countdown" id="camera-countdown"></div>
+          </div>
+          <div class="camera-controls">
+            <button class="photobooth-btn" id="start-camera-btn">📷 Buka Kamera</button>
+            <button class="photobooth-btn snap-btn" id="snap-btn" style="display:none;">📸 Jepret! (<span id="snap-count">0</span>/3)</button>
+          </div>
+          <canvas id="photo-canvas" style="display:none;"></canvas>
+        </div>
+
+        <!-- Photo Strip Result -->
+        <div class="photo-strip-container" id="photo-strip-container" style="display:none;">
+          <h3 class="strip-title">✨ Hasil Foto Kamu! ✨</h3>
+          <div class="photo-strip" id="photo-strip">
+            <!-- Header of strip -->
+            <div class="strip-header">
+              <p class="strip-header-text">🎂 Happy Birthday! 🎂</p>
+            </div>
+            <!-- Frame 1 -->
+            <div class="strip-frame" id="strip-frame-1">
+              <div class="frame-placeholder">📷 1</div>
+            </div>
+            <!-- Frame 2 -->
+            <div class="strip-frame" id="strip-frame-2">
+              <div class="frame-placeholder">📷 2</div>
+            </div>
+            <!-- Frame 3 -->
+            <div class="strip-frame" id="strip-frame-3">
+              <div class="frame-placeholder">📷 3</div>
+            </div>
+            <!-- Footer of strip -->
+            <div class="strip-footer">
+              <div class="strip-footer-chars">
+                <img src="assets/nailong.png" alt="Nailong" class="strip-char">
+                <img src="assets/bopeep.png" alt="Bo Peep" class="strip-char">
+              </div>
+              <p class="strip-date" id="strip-date"></p>
+              <p class="strip-footer-text">💖 with love 💖</p>
+            </div>
+          </div>
+          <div class="strip-actions">
+            <button class="photobooth-btn" id="download-strip-btn">💾 Download Foto</button>
+            <button class="photobooth-btn retake-btn" id="retake-btn">🔄 Foto Ulang</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Footer -->
+      <div class="card-footer">
+        <div class="footer-hearts">💖 💗 💕 💝 💖</div>
+        <p class="footer-text">I Love You So Much! 💕</p>
+        <p class="footer-from">~ With all my love, from your special one 🌹 ~</p>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Music Button -->
+  <button class="music-btn" id="music-btn" title="Play Birthday Song">🎵</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
